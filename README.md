@@ -15,3 +15,15 @@ python3 generator.py
 CLI flags:
 python3 generator.py -l 16 -c 3
 python3 generator.py -l 14 --no-symbols
+## Installation
+
+### Через pipx
+pipx install git+https://github.com/shohai0322-ui/password-gen.git
+
+### Из локальной папки
+pipx install -e .
+
+## Usage (pipx)
+password-gen -l 16 -c 2
+
+
