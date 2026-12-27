@@ -3,7 +3,6 @@ import secrets
 import string
 
 
-    lower = string.ascii_lowercase
 def build_alphabet(no_upper: bool, no_digits: bool, no_symbols: bool) -> str:
     alphabet = string.ascii_lowercase
     if not no_upper:
