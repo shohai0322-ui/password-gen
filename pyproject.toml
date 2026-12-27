@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-gen"
+version = "0.1.0"
+description = "Simple Python CLI password generator"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+
+[project.scripts]
+password-gen = "generator:main"
+
+[tool.setuptools]
+py-modules = ["generator"]
